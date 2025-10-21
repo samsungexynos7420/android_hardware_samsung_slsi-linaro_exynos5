@@ -71,7 +71,9 @@
 #include "ExynosExif.h"
 #include "exynos_v4l2.h"
 
+#ifndef ALIGN
 #define ALIGN(x,  a)       (((x) + (a) - 1) & ~((a) - 1))
+#endif
 namespace android {
 
 #define GAIA_FW_BETA                        1
